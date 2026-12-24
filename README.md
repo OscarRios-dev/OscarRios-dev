@@ -1,20 +1,18 @@
 # Oscar Rios
 
-I'm Oscar, an independent software developer with a background in web design.
-
-Most of my projects start with something I find unnecessarily difficult. I build tools to make those tasks simpler.
+I started in web design. These days I build tools that help people spot things that are easy to miss, like a layout that breaks at one screen width or a few black frames in a video export.
 
 ## Selected projects
 
-**[Breakpoint](https://github.com/OscarRios-dev/Breakpoint)**  
-Find the exact screen widths where text gets clipped, controls overlap, or a page starts scrolling sideways.
+**[Breakpoint](https://github.com/OscarRios-dev/Breakpoint)** · [View sample report](https://github.com/OscarRios-dev/Breakpoint/blob/HEAD/docs/report.png)  
+Inspect a page across viewport widths and see exactly where text gets clipped or controls overlap.
 
-**[Framecheck](https://github.com/OscarRios-dev/Framecheck)**  
-Check a video export before delivery. Jump to flagged moments on a timeline and review each cut in context.
+**[Framecheck](https://github.com/OscarRios-dev/Framecheck)** · [View timeline](https://github.com/OscarRios-dev/Framecheck/blob/HEAD/docs/report.png)  
+Scan a video locally with FFmpeg, then jump to possible freezes, black frames, or unexpected silence.
 
-**[Accretion](https://github.com/OscarRios-dev/Accretion)**  
-Explore your Obsidian vault as a 3D galaxy. Each note is a star, and each folder forms a constellation.
+**[Accretion](https://github.com/OscarRios-dev/accretion)** · [View galaxy](https://github.com/OscarRios-dev/accretion/blob/HEAD/docs/galaxy.png)  
+Explore an Obsidian vault as a 3D galaxy. Each note is a star, and links trace paths between them.
 
-## Contact
+---
 
- Open to new opportunities · [Email](mailto:hello.oscarrios@gmail.com)
+I'm open to new opportunities. [Get in touch](mailto:hello.oscarrios@gmail.com).
