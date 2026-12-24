@@ -1,6 +1,8 @@
-# Oscar
+# Oscar Rios
 
-I started out in web design. Today I build tools for developers and video editors, and I experiment with new ways to explore personal notes.
+I'm Oscar, an independent software developer with a background in web design.
+
+Most of my projects start with something I find unnecessarily difficult. I build tools to make those tasks simpler.
 
 ## Selected projects
 
