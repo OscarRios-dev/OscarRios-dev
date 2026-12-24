@@ -15,4 +15,4 @@ Explore your Obsidian vault as a 3D galaxy. Each note is a star, and each folder
 
 ## Contact
 
-[Email](mailto:hello.oscarrios@gmail.com) · [X](https://x.com/oscarr1os)
+[Email](mailto:hello.oscarrios@gmail.com) · Open to new opportunities.
