@@ -15,4 +15,4 @@ Explore an Obsidian vault as a 3D galaxy. Each note is a star, and links trace p
 
 ---
 
-I'm open to new opportunities. [Get in touch](mailto:hello.oscarrios@gmail.com).
+Have a workflow you’d like to improve? [Explore my portfolio](https://oscarrios.pages.dev/) or [get in touch](mailto:hello.oscarrios@gmail.com).
